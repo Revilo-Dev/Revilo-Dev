@@ -148,8 +148,7 @@ If you're using one of my mods in a pack, I'd love to see what
 you've made with it.
 
 My Discord is also the easiest place to get help, suggest features
-or see what I'm working on. Bug reports are always welcome on the
-relevant GitHub repository.
+or see what I'm working on.
 
 If you enjoy my work and want to support future updates, you can
 buy me a coffee.
